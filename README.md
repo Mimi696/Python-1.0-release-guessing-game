@@ -6,7 +6,7 @@ This is a beginner-friendly project for practicing **loops**, **conditionals**, 
 
 ---
 
-## 🖥️ Example Run
+## Example Run
 When was Python 1.0 released? 2000
 It was earlier than that!
 When was Python 1.0 released? 1990
@@ -17,7 +17,7 @@ Correct!
 
 ---
 
-## 🚀 How to Run
+## How to Run
 1. Make sure you have **Python 3** installed.
 2. Clone this repository:
    ```bash
